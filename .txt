@@ -1,0 +1,27 @@
+Mini Quiz system :
+
+propose : ask question and check answers
+
+Rules : 
+The system has a few questions
+The system should support:
+Checking the user’s answer
+Returning "Correct!" if the answer matches
+Returning "Incorrect!" if the answer doesn’t match
+Returning "Question not found" if the question doesn’t exist
+
+Optional advanced rules:
+Keep track of score
+Give special message if user gets all correct
+Handle invalid input using early return
+
+______________________________________
+
+
+Step 1: Check if the question exists
+   - If not → return "Question not found"
+Step 2: Compare user answer with correct answer
+   - If match → return "Correct!"
+   - Else → return "Incorrect!"
+Step 3: Optional: Keep track of score
+Step 4: Optional: If all answers correct → special message
